@@ -1,5 +1,3 @@
-https://github.com/smendis/CriminalDB.git
-
 git init
 
 git remote add origin https://github.com/smendis/CriminalDB.git
