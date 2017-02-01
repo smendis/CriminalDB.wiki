@@ -10,5 +10,11 @@ git commit -m "first commit"
 
 git push -u origin master
 
+#To remove a file
+git rm file.txt
+
+#To remove a directory
+git rm -r folder
+
 
 
